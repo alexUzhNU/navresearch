@@ -1,0 +1,2140 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "(averaged)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(середнє)"
+          }
+        }
+      }
+    },
+    "(high variance)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(висока варіативність)"
+          }
+        }
+      }
+    },
+    "(stable)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(стабільно)"
+          }
+        }
+      }
+    },
+    "%@ (%@%%)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (%2$@%%)"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ (%2$@%%)"
+          }
+        }
+      }
+    },
+    "%@ performs better overall" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ працює краще загалом"
+          }
+        }
+      }
+    },
+    "%@: CV %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: CV %2$@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: КВ %2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        }
+      }
+    },
+    "%lld iterations" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ітерацій"
+          }
+        }
+      }
+    },
+    "%lld locations" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld локацій"
+          }
+        }
+      }
+    },
+    "%lld locations selected" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вибрано %lld локацій"
+          }
+        }
+      }
+    },
+    "• 2-opt improvement for optimization" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• 2-opt покращення для оптимізації"
+          }
+        }
+      }
+    },
+    "• Alternative route suggestions" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Пропозиції альтернативних маршрутів"
+          }
+        }
+      }
+    },
+    "• Best for 15-40 locations" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Найкраще для 15-40 локацій"
+          }
+        }
+      }
+    },
+    "• Business logistics" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Бізнес-логістика"
+          }
+        }
+      }
+    },
+    "• CarPlay integration" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Інтеграція з CarPlay"
+          }
+        }
+      }
+    },
+    "• Circuit board drilling" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Свердління друкованих плат"
+          }
+        }
+      }
+    },
+    "• Considers all 8 reconnection options for 3 edges" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Розглядає всі 8 варіантів перез'єднання для 3 ребер"
+          }
+        }
+      }
+    },
+    "• Delivery route optimization" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Оптимізація маршрутів доставки"
+          }
+        }
+      }
+    },
+    "• Fastest algorithm (O(n²))" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Найшвидший алгоритм (O(n²))"
+          }
+        }
+      }
+    },
+    "• Good balance of speed and quality (~95% optimal)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Хороший баланс швидкості та якості (~95% оптимуму)"
+          }
+        }
+      }
+    },
+    "• Good for quick estimates or real-time applications" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Підходить для швидких оцінок або застосунків реального часу"
+          }
+        }
+      }
+    },
+    "• Guarantees optimal solution" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Гарантує оптимальне рішення"
+          }
+        }
+      }
+    },
+    "• Held-Karp algorithm with memoization" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Алгоритм Хелда-Карпа з мемоізацією"
+          }
+        }
+      }
+    },
+    "• Higher quality routes than 2-opt (~98% optimal)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Якісніші маршрути ніж 2-opt (~98% оптимуму)"
+          }
+        }
+      }
+    },
+    "• Initial solution for other algorithms" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Початкове рішення для інших алгоритмів"
+          }
+        }
+      }
+    },
+    "• iOS navigation apps" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• iOS навігаційні додатки"
+          }
+        }
+      }
+    },
+    "• Limited to ≤15 locations (exponential complexity)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Обмежено ≤15 локацій (експоненційна складність)"
+          }
+        }
+      }
+    },
+    "• Low-latency applications" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Застосунки з низькою затримкою"
+          }
+        }
+      }
+    },
+    "• Multi-modal routing options" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Мультимодальні варіанти маршрутів"
+          }
+        }
+      }
+    },
+    "• Multi-stop delivery" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Доставка з кількома зупинками"
+          }
+        }
+      }
+    },
+    "• Nearest Neighbor + 2-opt + 3-opt optimization" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Найближчий сусід + 2-opt + 3-opt оптимізація"
+          }
+        }
+      }
+    },
+    "• Nearest Neighbor heuristic for initial solution" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Евристика найближчого сусіда для початкового рішення"
+          }
+        }
+      }
+    },
+    "• No optimization phase" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Без фази оптимізації"
+          }
+        }
+      }
+    },
+    "• Quick distance estimates" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Швидкі оцінки відстані"
+          }
+        }
+      }
+    },
+    "• Real-time route suggestions" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Пропозиції маршрутів у реальному часі"
+          }
+        }
+      }
+    },
+    "• Real-time traffic and incidents" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Трафік та інциденти в реальному часі"
+          }
+        }
+      }
+    },
+    "• Real-time traffic consideration" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Врахування трафіку в реальному часі"
+          }
+        }
+      }
+    },
+    "• Routes typically ~80% of optimal" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Маршрути зазвичай ~80% від оптимуму"
+          }
+        }
+      }
+    },
+    "• Sales territory planning" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Планування територій продажів"
+          }
+        }
+      }
+    },
+    "• Street View integration" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Інтеграція з Street View"
+          }
+        }
+      }
+    },
+    "• Tourism route planning" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Планування туристичних маршрутів"
+          }
+        }
+      }
+    },
+    "• Traffic-aware routing" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Маршрутизація з урахуванням трафіку"
+          }
+        }
+      }
+    },
+    "• Transit routing" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Маршрутизація громадського транспорту"
+          }
+        }
+      }
+    },
+    "• Turn-by-turn navigation" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Покрокова навігація"
+          }
+        }
+      }
+    },
+    "• Walking directions" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Пішохідні маршрути"
+          }
+        }
+      }
+    },
+    "• Waypoint optimization" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• Оптимізація проміжних точок"
+          }
+        }
+      }
+    },
+    "+%lld more" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld ще"
+          }
+        }
+      }
+    },
+    "±%@" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "±%@"
+          }
+        }
+      }
+    },
+    "0 MB" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0 МБ"
+          }
+        }
+      }
+    },
+    "1" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1"
+          }
+        }
+      }
+    },
+    "1.0.0" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1.0.0"
+          }
+        }
+      }
+    },
+    "2-Opt Implementation:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реалізація 2-Opt:"
+          }
+        }
+      }
+    },
+    "3-opt extends 2-opt by removing 3 edges and trying all 8 possible reconnections. It runs after 2-opt to find improvements that require changing 3 edges simultaneously. Uses distance matrix caching for performance." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3-opt розширює 2-opt, видаляючи 3 ребра та пробуючи всі 8 можливих перез'єднань. Запускається після 2-opt для пошуку покращень, що потребують одночасної зміни 3 ребер. Використовує кешування матриці відстаней для продуктивності."
+          }
+        }
+      }
+    },
+    "3-Opt Implementation:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реалізація 3-Opt:"
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Про додаток"
+          }
+        }
+      }
+    },
+    "About This App" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Про цей додаток"
+          }
+        }
+      }
+    },
+    "Add Location" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Додати локацію"
+          }
+        }
+      }
+    },
+    "Address (optional)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Адреса (необов'язково)"
+          }
+        }
+      }
+    },
+    "Algorithm" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алгоритм"
+          }
+        }
+      }
+    },
+    "Algorithm 1" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алгоритм 1"
+          }
+        }
+      }
+    },
+    "Algorithm 1:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алгоритм 1:"
+          }
+        }
+      }
+    },
+    "Algorithm 2" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алгоритм 2"
+          }
+        }
+      }
+    },
+    "Algorithm 2:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алгоритм 2:"
+          }
+        }
+      }
+    },
+    "Algorithm Configuration" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Налаштування алгоритму"
+          }
+        }
+      }
+    },
+    "Algorithm Time" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Час алгоритму"
+          }
+        }
+      }
+    },
+    "Algorithms" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алгоритми"
+          }
+        }
+      }
+    },
+    "Algorithms run sequentially for accurate measurement" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алгоритми запускаються послідовно для точного вимірювання"
+          }
+        }
+      }
+    },
+    "API" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API"
+          }
+        }
+      }
+    },
+    "API Calls" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API виклики"
+          }
+        }
+      }
+    },
+    "API Time" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Час API"
+          }
+        }
+      }
+    },
+    "Apple Maps Default Routing" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стандартна маршрутизація Apple Maps"
+          }
+        }
+      }
+    },
+    "Are you sure you want to delete all run history? This cannot be undone." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ви впевнені, що хочете видалити всю історію запусків? Це неможливо скасувати."
+          }
+        }
+      }
+    },
+    "Average" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Середнє"
+          }
+        }
+      }
+    },
+    "Bay Area (8)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бей-Ерія (8)"
+          }
+        }
+      }
+    },
+    "Benchmark All" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тестувати всі"
+          }
+        }
+      }
+    },
+    "Benchmark Details" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Деталі бенчмарку"
+          }
+        }
+      }
+    },
+    "Benchmark Mode" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Режим бенчмарку"
+          }
+        }
+      }
+    },
+    "Benchmark Results (%lld iterations)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Результати бенчмарку (%lld ітерацій)"
+          }
+        }
+      }
+    },
+    "Benchmarked" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Протестовано"
+          }
+        }
+      }
+    },
+    "Best Use Cases" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найкращі випадки використання"
+          }
+        }
+      }
+    },
+    "Build" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Збірка"
+          }
+        }
+      }
+    },
+    "Cache Size" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Розмір кешу"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скасувати"
+          }
+        }
+      }
+    },
+    "Clear" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити"
+          }
+        }
+      }
+    },
+    "Clear All" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити все"
+          }
+        }
+      }
+    },
+    "Clear Cache" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити кеш"
+          }
+        }
+      }
+    },
+    "Clear History" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити історію"
+          }
+        }
+      }
+    },
+    "Clear Test Results" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити результати тестів"
+          }
+        }
+      }
+    },
+    "Clustered" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кластеризовані"
+          }
+        }
+      }
+    },
+    "Clustered (11)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кластеризовані (11)"
+          }
+        }
+      }
+    },
+    "Coefficient of Variation:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коефіцієнт варіації:"
+          }
+        }
+      }
+    },
+    "Compare" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порівняти"
+          }
+        }
+      }
+    },
+    "Compare Algorithms" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порівняти алгоритми"
+          }
+        }
+      }
+    },
+    "Compare built-in algorithms with custom implementations to understand performance differences and optimization strategies." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порівняйте вбудовані алгоритми з власними реалізаціями, щоб зрозуміти різницю в продуктивності та стратегії оптимізації."
+          }
+        }
+      }
+    },
+    "Compare with Benchmark" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порівняти з бенчмарком"
+          }
+        }
+      }
+    },
+    "Comparison" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порівняння"
+          }
+        }
+      }
+    },
+    "Comparison Results" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Результати порівняння"
+          }
+        }
+      }
+    },
+    "Comparisons" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порівняння"
+          }
+        }
+      }
+    },
+    "Current Location:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поточна локація:"
+          }
+        }
+      }
+    },
+    "Data Management" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Керування даними"
+          }
+        }
+      }
+    },
+    "Default Algorithm" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алгоритм за замовчуванням"
+          }
+        }
+      }
+    },
+    "Default Map Provider" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Постачальник мап за замовчуванням"
+          }
+        }
+      }
+    },
+    "Delivery (12)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доставка (12)"
+          }
+        }
+      }
+    },
+    "Delivery Route (12)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Маршрут доставки (12)"
+          }
+        }
+      }
+    },
+    "Developer Options" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Опції розробника"
+          }
+        }
+      }
+    },
+    "Difference: %@" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Різниця: %@"
+          }
+        }
+      }
+    },
+    "Difference: %@m (%@%%)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Difference: %1$@m (%2$@%%)"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Різниця: %1$@м (%2$@%%)"
+          }
+        }
+      }
+    },
+    "Difference: %@s" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Різниця: %@с"
+          }
+        }
+      }
+    },
+    "Distance" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відстань"
+          }
+        }
+      }
+    },
+    "Distance Difference:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Різниця відстані:"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
+          }
+        }
+      }
+    },
+    "Dynamic Programming Implementation:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реалізація динамічного програмування:"
+          }
+        }
+      }
+    },
+    "Enable" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Увімкнути"
+          }
+        }
+      }
+    },
+    "Est. Travel" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Орієнт. час"
+          }
+        }
+      }
+    },
+    "Estimated Travel Time" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Орієнтовний час подорожі"
+          }
+        }
+      }
+    },
+    "Export" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Експорт"
+          }
+        }
+      }
+    },
+    "Export All" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Експортувати все"
+          }
+        }
+      }
+    },
+    "Export Debug Log" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Експортувати лог налагодження"
+          }
+        }
+      }
+    },
+    "Export Results" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Експортувати результати"
+          }
+        }
+      }
+    },
+    "Extended (15)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Розширений (15)"
+          }
+        }
+      }
+    },
+    "Extended Bay Area (15)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Розширена Бей-Ерія (15)"
+          }
+        }
+      }
+    },
+    "Features:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Функції:"
+          }
+        }
+      }
+    },
+    "Finds the shortest possible route that visits each location exactly once and returns to the starting point." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знаходить найкоротший можливий маршрут, який відвідує кожну локацію рівно один раз і повертається до початкової точки."
+          }
+        }
+      }
+    },
+    "Generate" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Згенерувати"
+          }
+        }
+      }
+    },
+    "Google Maps API Key" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API ключ Google Maps"
+          }
+        }
+      }
+    },
+    "Google Maps Default Routing" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стандартна маршрутизація Google Maps"
+          }
+        }
+      }
+    },
+    "Greedy Nearest Neighbor" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Жадібний найближчий сусід"
+          }
+        }
+      }
+    },
+    "History" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Історія"
+          }
+        }
+      }
+    },
+    "Home" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Головна"
+          }
+        }
+      }
+    },
+    "Implementation Notes" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Примітки до реалізації"
+          }
+        }
+      }
+    },
+    "Implements the Held-Karp dynamic programming algorithm with bitmask memoization. Guarantees optimal solution but has O(n²·2ⁿ) complexity, limiting practical use to ~15 locations." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реалізує алгоритм динамічного програмування Хелда-Карпа з бітовою маскою мемоізації. Гарантує оптимальне рішення, але має складність O(n²·2ⁿ), що обмежує практичне використання ~15 локаціями."
+          }
+        }
+      }
+    },
+    "Iterations" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ітерації"
+          }
+        }
+      }
+    },
+    "Iterations:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ітерації:"
+          }
+        }
+      }
+    },
+    "Key Features" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ключові функції"
+          }
+        }
+      }
+    },
+    "Large (20)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Великий (20)"
+          }
+        }
+      }
+    },
+    "Large Bay Area (20)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Велика Бей-Ерія (20)"
+          }
+        }
+      }
+    },
+    "Latitude" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Широта"
+          }
+        }
+      }
+    },
+    "Location Details" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Деталі локації"
+          }
+        }
+      }
+    },
+    "Location Services" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Служби локації"
+          }
+        }
+      }
+    },
+    "Location Set" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Набір локацій"
+          }
+        }
+      }
+    },
+    "Location Set:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Набір локацій:"
+          }
+        }
+      }
+    },
+    "Locations" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Локації"
+          }
+        }
+      }
+    },
+    "Locations (%lld)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Локації (%lld)"
+          }
+        }
+      }
+    },
+    "Longitude" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Довгота"
+          }
+        }
+      }
+    },
+    "Map Provider" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Постачальник мап"
+          }
+        }
+      }
+    },
+    "Map Provider:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Постачальник мап:"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назва"
+          }
+        }
+      }
+    },
+    "Navigation Algorithm Research Lab" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лабораторія дослідження навігаційних алгоритмів"
+          }
+        }
+      }
+    },
+    "NavResearch" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NavResearch"
+          }
+        }
+      }
+    },
+    "No custom locations added" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Немає доданих локацій"
+          }
+        }
+      }
+    },
+    "No Run History" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Немає історії запусків"
+          }
+        }
+      }
+    },
+    "NYC (26)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нью-Йорк (26)"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "on" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "на"
+          }
+        }
+      }
+    },
+    "Performance Characteristics" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Характеристики продуктивності"
+          }
+        }
+      }
+    },
+    "Points: %lld" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Точок: %lld"
+          }
+        }
+      }
+    },
+    "Preferences" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Налаштування"
+          }
+        }
+      }
+    },
+    "Preset Scenarios" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готові сценарії"
+          }
+        }
+      }
+    },
+    "Print to Console" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вивести в консоль"
+          }
+        }
+      }
+    },
+    "Quick Summary" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Короткий підсумок"
+          }
+        }
+      }
+    },
+    "Random Points Generator" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Генератор випадкових точок"
+          }
+        }
+      }
+    },
+    "Range" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Діапазон"
+          }
+        }
+      }
+    },
+    "Recent Runs" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Останні запуски"
+          }
+        }
+      }
+    },
+    "Requires Google Maps API key with Directions API enabled. Supports server-side waypoint optimization. Usage is subject to Google's pricing and quotas." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Потребує API ключ Google Maps з увімкненим Directions API. Підтримує серверну оптимізацію проміжних точок. Використання підпорядковане цінам та квотам Google."
+          }
+        }
+      }
+    },
+    "Requires valid Apple Developer account and MapKit entitlements. Uses Apple's servers for route calculation with real-time traffic data." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Потребує дійсний обліковий запис Apple Developer та права MapKit. Використовує сервери Apple для розрахунку маршрутів з даними трафіку в реальному часі."
+          }
+        }
+      }
+    },
+    "Reset" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скинути"
+          }
+        }
+      }
+    },
+    "Reset to Defaults" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скинути до стандартних"
+          }
+        }
+      }
+    },
+    "Reset to Defaults?" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скинути до стандартних?"
+          }
+        }
+      }
+    },
+    "Route Visualization" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Візуалізація маршруту"
+          }
+        }
+      }
+    },
+    "Run algorithm comparisons or tests to see results here" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустіть порівняння алгоритмів або тести, щоб побачити результати тут"
+          }
+        }
+      }
+    },
+    "Run algorithm multiple times to get accurate timing with standard deviation" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустіть алгоритм кілька разів для отримання точного часу зі стандартним відхиленням"
+          }
+        }
+      }
+    },
+    "Run algorithms multiple times to get accurate timing with standard deviation" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустіть алгоритми кілька разів для отримання точного часу зі стандартним відхиленням"
+          }
+        }
+      }
+    },
+    "Run Benchmark" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустити бенчмарк"
+          }
+        }
+      }
+    },
+    "Run Details" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Деталі запуску"
+          }
+        }
+      }
+    },
+    "Run History" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Історія запусків"
+          }
+        }
+      }
+    },
+    "Run Test" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустити тест"
+          }
+        }
+      }
+    },
+    "Select Algorithm" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обрати алгоритм"
+          }
+        }
+      }
+    },
+    "Select All" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обрати всі"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Налаштування"
+          }
+        }
+      }
+    },
+    "SF Landmarks" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пам'ятки СФ"
+          }
+        }
+      }
+    },
+    "SF Landmarks (10)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пам'ятки СФ (10)"
+          }
+        }
+      }
+    },
+    "Show Debug Information" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показати інформацію налагодження"
+          }
+        }
+      }
+    },
+    "Simple greedy algorithm that always visits the closest unvisited location next." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Простий жадібний алгоритм, який завжди відвідує найближчу невідвідану локацію."
+          }
+        }
+      }
+    },
+    "Simple greedy algorithm: start at first location, always move to the nearest unvisited location. Very fast but produces suboptimal routes (~80% of optimal on average)." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Простий жадібний алгоритм: починає з першої локації, завжди рухається до найближчої невідвіданої. Дуже швидкий, але дає субоптимальні маршрути (~80% від оптимуму в середньому)."
+          }
+        }
+      }
+    },
+    "Standard Deviation" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стандартне відхилення"
+          }
+        }
+      }
+    },
+    "Status:" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Статус:"
+          }
+        }
+      }
+    },
+    "Std Dev" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ст. відх."
+          }
+        }
+      }
+    },
+    "Test Configuration" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Конфігурація тесту"
+          }
+        }
+      }
+    },
+    "Test Controls" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Керування тестами"
+          }
+        }
+      }
+    },
+    "Test Lab" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тест лаба"
+          }
+        }
+      }
+    },
+    "Test Locations" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тестові локації"
+          }
+        }
+      }
+    },
+    "Test Results" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Результати тестів"
+          }
+        }
+      }
+    },
+    "These actions cannot be undone." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ці дії не можна скасувати."
+          }
+        }
+      }
+    },
+    "These settings affect the default behavior of the app." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ці налаштування впливають на поведінку додатка за замовчуванням."
+          }
+        }
+      }
+    },
+    "This app is designed to test and compare different navigation algorithms on both Apple Maps and Google Maps platforms." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цей додаток призначений для тестування та порівняння різних навігаційних алгоритмів на платформах Apple Maps та Google Maps."
+          }
+        }
+      }
+    },
+    "This implementation uses Nearest Neighbor to generate an initial tour, then applies 2-opt local search to improve it. 2-opt tries swapping pairs of edges to find shorter routes." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ця реалізація використовує найближчого сусіда для генерації початкового маршруту, потім застосовує 2-opt локальний пошук для покращення. 2-opt намагається міняти пари ребер для пошуку коротших маршрутів."
+          }
+        }
+      }
+    },
+    "This will reset all settings to their default values. Your API key will be preserved." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Це скине всі налаштування до значень за замовчуванням. Ваш API ключ буде збережено."
+          }
+        }
+      }
+    },
+    "Time Range (min - max)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Діапазон часу (мін - макс)"
+          }
+        }
+      }
+    },
+    "To get a Google Maps API key:\n1. Go to Google Cloud Console\n2. Create a new project or select existing\n3. Enable Maps SDK for iOS\n4. Enable Directions API\n5. Create credentials (API Key)\n6. Restrict the key to your app's bundle ID" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щоб отримати API ключ Google Maps:\n1. Перейдіть до Google Cloud Console\n2. Створіть новий проект або виберіть існуючий\n3. Увімкніть Maps SDK для iOS\n4. Увімкніть Directions API\n5. Створіть облікові дані (API Key)\n6. Обмежте ключ до bundle ID вашого додатка"
+          }
+        }
+      }
+    },
+    "Total" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загалом"
+          }
+        }
+      }
+    },
+    "Total Calculation Time" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загальний час обчислення"
+          }
+        }
+      }
+    },
+    "Total Distance" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загальна відстань"
+          }
+        }
+      }
+    },
+    "Total Runs" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Всього запусків"
+          }
+        }
+      }
+    },
+    "Travel Time" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Час подорожі"
+          }
+        }
+      }
+    },
+    "Traveling Salesman Problem (TSP)" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Задача комівояжера (TSP)"
+          }
+        }
+      }
+    },
+    "Uses Apple's proprietary routing algorithm with real-time traffic data." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Використовує власний алгоритм маршрутизації Apple з даними трафіку в реальному часі."
+          }
+        }
+      }
+    },
+    "Uses Google's advanced routing algorithm with extensive traffic and road data." : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Використовує розширений алгоритм маршрутизації Google з великими даними про трафік та дороги."
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версія"
+          }
+        }
+      }
+    },
+    "Visual Comparison" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Візуальне порівняння"
+          }
+        }
+      }
+    },
+    "Will auto-wait for rate limit (%lld/%lld requests available)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Will auto-wait for rate limit (%1$lld/%2$lld requests available)"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автоочікування ліміту запитів (%1$lld/%2$lld доступно)"
+          }
+        }
+      }
+    },
+    "Winner: %@" : {
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переможець: %@"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}
